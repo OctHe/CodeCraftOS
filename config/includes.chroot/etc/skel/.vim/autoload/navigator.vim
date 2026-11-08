@@ -13,7 +13,7 @@ function! navigator#Nerdtree(plugin_dir)
     return
   endif
 
-  let NERTTreeCaseSensitiveSort = 1
+  let NERDTreeCaseSensitiveSort = 1
   let NERDTreeWinSize = 35
 
   augroup NERDTree

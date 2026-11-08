@@ -1,5 +1,25 @@
-# Backupfiles
+# Editor junk
 /**/*~
 /**/*swp
 /**/*swo
+*~
+*.un~
+*.swp
+*.swo
+*.swn
+
+# live-build outputs
+/.build/
+/binary/
+/cache/
+/chroot/
+/live-image-*
+/*.iso
+/*.contents
+/*.files
+/*.packages
+/*.zsync
+/binary.modified_timestamps
+/chroot.files
+/chroot.packages.*
 

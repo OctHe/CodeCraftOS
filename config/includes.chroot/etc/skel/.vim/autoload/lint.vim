@@ -46,8 +46,10 @@ function! lint#ALE(plugin_dir)
         \ }
 
   " Options for mypy
-  let l:venv_dir = system('which python')
-  let g:ale_python_mypy_options = trim('--python-executable ' .. l:venv_dir)
+  let l:python = exepath('python3')
+  if !empty(l:python)
+    let g:ale_python_mypy_options = '--python-executable ' . l:python
+  endif
 
   " Autopep8 and Autoflake are based on pycodestyle and Pyflakes, respectively
   let g:ale_fixers = {

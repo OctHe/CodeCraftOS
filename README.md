@@ -1,11 +1,11 @@
 # CodeCraftOS
 
 A custom Debian system based on live-build.
-This project does not provide a Debian live ISO, but it can build a ISO.
+This project does not provide a Debian live ISO, but it can build an ISO.
 
 ## Preinstallation
 
-Install *live-build* in debian
+Install *live-build* on Debian
 
     sudo apt install live-build
 
@@ -15,7 +15,7 @@ Clone the project with
 
     git clone https://github.com/OctHe/CodeCraftOS
 
-Config it with
+Configure it with
 
     lb config \
         --distribution trixie \
@@ -34,24 +34,24 @@ Config it with
         --architectures amd64 \
         --archive-areas "main contrib non-free non-free-firmware" \
 
-Note that the *MIRROR* and *SECURITY_MIRROR* are two variables in bash that indicate the ULR of the mirror.
-Use the aliyun mirror as the example:
+Note that the *MIRROR* and *SECURITY_MIRROR* are two variables in bash that indicate the URL of the mirror.
+Use the Aliyun mirror as an example:
 
     MIRROR=http://mirrors.aliyun.com/debian/
     SECURITY_MIRROR=http://mirrors.aliyun.com/debian-security/
 
 ## Build
 
-Generate the ISO requires root permission
+Generating the ISO requires root permissions.
 
     sudo lb build
 
-The output is a \*.iso file named as *live-image-amd64.hybrid.iso* in the current directory.
+The output is a \*.iso file named *live-image-amd64.hybrid.iso* in the current directory.
 
 
 ## Rebuild
 
-Remove all files, or rebuild the project will fail
+Remove all files, otherwise the rebuild will fail.
 
     sudo lb clean
     sudo rm -rf cache

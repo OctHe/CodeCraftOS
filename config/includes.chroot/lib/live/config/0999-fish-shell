@@ -1,4 +1,9 @@
 #!/bin/sh
-set -e
+set -eu
 
-chsh -s /usr/bin/fish user
+# live-config creates the live user with UID 1000, but the name can be
+# overridden with the "username=" kernel parameter.
+LIVE_USER="$(getent passwd 1000 | cut -d: -f1)"
+[ -n "$LIVE_USER" ] || exit 0
+
+chsh -s /usr/bin/fish "$LIVE_USER"

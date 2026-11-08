@@ -39,7 +39,7 @@ if !filereadable(s:vim_plug)
     echo "curl plug.vim from raw.githubusercontent.com failed. Try git clone.\n"
 
     call system('git clone https://github.com/junegunn/vim-plug /tmp/vim-plug')
-    call system('cp /tmp/vim-plug/plug.vim'.s:vim_plug)
+    call system('cp /tmp/vim-plug/plug.vim ' . s:vim_plug)
     call system('rm -rf /tmp/vim-plug')
   endif
 
