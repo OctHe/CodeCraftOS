@@ -84,6 +84,9 @@ if executable('tmux')
   Plug 'preservim/vimux'
 endif
 
+" Show git status in the file tree
+Plug 'xuyuanp/nerdtree-git-plugin'
+
 " Enhanced star keymapping. Avoid jumping to next
 Plug 'vim-scripts/star-search'
 Plug 'vim-scripts/DrawIt'
@@ -255,6 +258,14 @@ set wildmenu                   " display completion matches in a status line
 set number                     " Show line number
 set mouse=a                    " Enable mouse in all mode
 set fileencodings=utf-8,gb18030,latin1
+
+" Keep backup and persistent-undo files out of the working tree.
+let s:vim_cache = expand('~/.cache/vim')
+call mkdir(s:vim_cache . '/backup', 'p')
+call mkdir(s:vim_cache . '/undo', 'p')
+let &backupdir = s:vim_cache . '/backup//'
+let &undodir = s:vim_cache . '/undo//'
+set undofile
 
 set foldmethod=indent
 set foldcolumn=4
