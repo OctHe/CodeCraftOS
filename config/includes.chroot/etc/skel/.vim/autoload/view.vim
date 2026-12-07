@@ -96,5 +96,24 @@ function! view#Whichkey(plugin_dir)
 
 endfunction
 
+function! view#Lightline(plugin_dir)
+  if empty(globpath(a:plugin_dir, 'lightline.vim/plugin/lightline.vim'))
+    return
+  endif
+
+  " Show status line and tab line
+  set laststatus=2
+  set showtabline=2
+
+  let g:lightline#bufferline#show_number  = 1
+  let g:lightline#bufferline#shorten_path = 0
+  let g:lightline#bufferline#unnamed      = '[No Name]'
+
+  let g:lightline                  = {}
+  let g:lightline.tabline          = {'left': [['buffers']], 'right': [['close']]}
+  let g:lightline.component_expand = {'buffers': 'lightline#bufferline#buffers'}
+  let g:lightline.component_type   = {'buffers': 'tabsel'}
+
+endfunction
 
 " vim: set sw=2 sts=2 et fdm=marker:

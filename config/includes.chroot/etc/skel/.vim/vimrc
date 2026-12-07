@@ -128,6 +128,7 @@ Plug 'itchyny/lightline.vim'
 
 " bufferline extension for lightline
 Plug 'mengelbrecht/lightline-bufferline'
+autocmd User plugin_config call view#Lightline(s:plugin_dir)
 
 " Expand and shrink region with '+' and '_', respectively
 Plug 'terryma/vim-expand-region'
