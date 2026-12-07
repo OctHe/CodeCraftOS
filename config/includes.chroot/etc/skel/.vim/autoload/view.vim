@@ -29,17 +29,6 @@ function! view#Rainbow(plugin_dir)
 
 endfunction
 
-function! view#Airline(plugin_dir)
-
-  if empty(globpath(a:plugin_dir, 'vim-airline/plugin/airline.vim'))
-    return
-  endif
-
-  let g:airline#extensions#tabline#enabled = 1        " Enhanced tabline
-  let g:airline#extensions#tabline#buffer_nr_show = 1 " Show buffer number
-
-endfunction
-
 function! view#Whichkey(plugin_dir)
 
   if empty(globpath(a:plugin_dir, 'vim-which-key/plugin/which_key.vim'))
