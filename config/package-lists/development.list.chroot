@@ -8,14 +8,11 @@ cmake
 make
 g++
 universal-ctags
-cscope
+ddd
 
 # Debian
 build-essential
 zlib1g-dev
-
-# Latex
-texlive
 
 # Ruby
 ruby-full
