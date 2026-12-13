@@ -1,13 +1,18 @@
 curl
 fish
 vim-gtk3
+
+# Version control
 git
+subversion
 
 # C/C++
 cmake
 make
+ccache
 g++
 universal-ctags
+# ddd is a GUI of gdb
 ddd
 
 # Debian
