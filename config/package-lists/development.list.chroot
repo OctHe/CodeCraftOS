@@ -1,21 +1,23 @@
 curl
 fish
 vim-gtk3
+
+# Version control
 git
+subversion
 
 # C/C++
 cmake
 make
+ccache
 g++
 universal-ctags
-cscope
+# ddd is a GUI of gdb
+ddd
 
 # Debian
 build-essential
 zlib1g-dev
-
-# Latex
-texlive
 
 # Ruby
 ruby-full
