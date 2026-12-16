@@ -162,9 +162,6 @@ elseif has('python3')
   Plug 'maralla/completor.vim'
 endif
 
-" Archived: Replace it with Nerdcommenter, since this uses g as the leader.
-Plug 'tomtom/tcomment_vim'
-
 Plug 'voldikss/vim-floaterm'
 autocmd User plugin_config call runner#Floaterm(s:plugin_dir)
 
@@ -172,7 +169,7 @@ autocmd User plugin_config call runner#Floaterm(s:plugin_dir)
 " version
 Plug 'christoomey/vim-tmux-navigator'
 
-" Sneak: Jump with 2 chars.
+" Sneak: Jump with 2 chars and enhance f/F/t/T
 Plug 'justinmk/vim-sneak'
 autocmd User plugin_config call navigator#Sneak(s:plugin_dir)
 " Path navigator. vim-dirvish only operates files with Shdo, which is
@@ -201,7 +198,13 @@ Plug 'AndrewRadev/splitjoin.vim'
 
 Plug 'ntpeters/vim-better-whitespace'
 
+" Addtional text objects
+Plug 'wellle/target.vim'
 Plug 'wellle/context.vim'
+
+Plug 'rhysd/git-messenger.vim'
+" Archived Enhanced f/F/t/T. This keys also can repeat. Replace it with sneak
+" Plug 'rhysd/clever-f.vim'
 
 " Enhanced %
 Plug 'andymass/vim-matchup'

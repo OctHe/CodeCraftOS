@@ -45,7 +45,7 @@ function! navigator#Sneak(plugin_dir)
     return
   endif
 
-  " 1-charactor sneak for enhanced f/F/t/T
+  " 1-charactor sneak for enhanced f/F/t/T. It repeats with ; and ,
   nmap f <Plug>Sneak_f
   nmap F <Plug>Sneak_F
   xmap f <Plug>Sneak_f
